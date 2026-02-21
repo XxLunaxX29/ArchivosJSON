@@ -35,7 +35,6 @@
             btnCambios = new Button();
             btnAgregarInfo = new Button();
             dataGridView1 = new DataGridView();
-            dataGridView2 = new DataGridView();
             label1 = new Label();
             label2 = new Label();
             label3 = new Label();
@@ -43,7 +42,6 @@
             txtCalle = new TextBox();
             txtNumero = new TextBox();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridView2).BeginInit();
             SuspendLayout();
             // 
             // btnBuscar
@@ -74,7 +72,7 @@
             EliminarInfo.TabIndex = 2;
             EliminarInfo.Text = "Eliminar Info";
             EliminarInfo.UseVisualStyleBackColor = true;
-            EliminarInfo.Click += EliminarInfo_Click;
+            EliminarInfo.Click += btnEliminarInfo_Click;
             // 
             // btnAbrirArchivo
             // 
@@ -109,20 +107,11 @@
             // dataGridView1
             // 
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Location = new Point(0, 166);
+            dataGridView1.Location = new Point(16, 153);
             dataGridView1.Name = "dataGridView1";
             dataGridView1.RowHeadersWidth = 51;
-            dataGridView1.Size = new Size(580, 188);
+            dataGridView1.Size = new Size(580, 272);
             dataGridView1.TabIndex = 6;
-            // 
-            // dataGridView2
-            // 
-            dataGridView2.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView2.Location = new Point(0, 360);
-            dataGridView2.Name = "dataGridView2";
-            dataGridView2.RowHeadersWidth = 51;
-            dataGridView2.Size = new Size(580, 88);
-            dataGridView2.TabIndex = 7;
             // 
             // label1
             // 
@@ -183,7 +172,6 @@
             Controls.Add(label3);
             Controls.Add(label2);
             Controls.Add(label1);
-            Controls.Add(dataGridView2);
             Controls.Add(dataGridView1);
             Controls.Add(btnAgregarInfo);
             Controls.Add(btnCambios);
@@ -194,7 +182,6 @@
             Name = "Form1";
             Text = "Form1";
             ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridView2).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -208,7 +195,6 @@
         private Button btnCambios;
         private Button btnAgregarInfo;
         private DataGridView dataGridView1;
-        private DataGridView dataGridView2;
         private Label label1;
         private Label label2;
         private Label label3;
